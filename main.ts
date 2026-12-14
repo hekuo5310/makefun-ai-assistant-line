@@ -9,7 +9,7 @@ const parts = [
   'and — judging by my calendar —',
   'most of my decisions.',
 ];
-const entry = parts.join(' ');
+const entry = parts.join(' ').trim();
 
 if ([...entry].length > 140) {
   throw new Error('entry exceeds the 140 character cap');
